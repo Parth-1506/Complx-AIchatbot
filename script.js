@@ -2,7 +2,7 @@
    CONFIGURATION
 ========================================= */
 
-const API_KEY = "AQ.Ab8RN6LiNyGdBHl6939oWcw0DkAW00KDTFOLlu1SurUBhiz8dA";
+const KEY = "";
 
 
 /* =========================================
@@ -993,7 +993,7 @@ async function askComplx() {
         "https://generativelanguage.googleapis.com/" +
         "v1beta/models/" +
         "gemini-3.6-flash:generateContent?key=" +
-        API_KEY;
+        KEY;
 
 
     /*
