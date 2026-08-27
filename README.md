@@ -27,7 +27,7 @@ A modern, lightweight AI chatbot built with **HTML, CSS, and Vanilla JavaScript*
 
 ---
 
-## 📸 Preview
+<!-- ## 📸 Preview
 
 > Add screenshots of your project here.
 
@@ -36,7 +36,7 @@ screenshots/
 ├── home.png
 ├── conversation.png
 └── mobile.png
-```
+``` -->
 
 ---
 
